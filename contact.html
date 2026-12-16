@@ -1,0 +1,63 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact | CodeCraft</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>CodeCraft</h1>
+
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="portfolio.html">Portfolio</a>
+            <a href="contact.html">Contact</a>
+        </nav>
+    </header>
+
+    <section class="contact">
+        <div class="contact-container">
+
+            <h2>Let's Work Together</h2>
+
+            <p>
+                Have a project in mind?
+                Let's build something great.
+                Contact me and tell me what you need.
+            </p>
+
+            <form action="https://formsubmit.co/codecraft.eu@gmail.com" method="POST">
+
+                <input type="hidden" name="_subject" value="New CodeCraft inquiry">
+                <input type="hidden" name="_captcha" value="false">
+
+                <input type="text" name="name"
+                    placeholder="Your Name" required>
+
+                <input type="email" name="email"
+                    placeholder="Your Email" required>
+
+                <input type="text" name="subject"
+                    placeholder="Project Type" required>
+
+                <textarea name="message"
+                    placeholder="Tell me about your project..."
+                    rows="6" required></textarea>
+
+                <button type="submit">Send Message</button>
+
+            </form>
+
+        </div>
+    </section>
+
+    <footer>
+        <p>© 2026 CodeCraft. All rights reserved.</p>
+    </footer>
+
+</body>
+</html>
