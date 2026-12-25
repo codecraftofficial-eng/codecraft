@@ -4,15 +4,10 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Contact | CodeCraft</title>
-    <link rel="stylesheet" href="style.css">
 
-    <script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"></script>
-    <script>
-        emailjs.init({
-            publicKey: "TyaLe4cX5xUU0KJa4"
-        });
-    </script>
+    <title>Contact | CodeCraft</title>
+
+    <link rel="stylesheet" href="style.css">
 </head>
 <body>
 
@@ -82,46 +77,11 @@
         <p>© 2026 CodeCraft. All rights reserved.</p>
     </footer>
 
-    <script>
-        const form = document.getElementById("contact-form");
-        const button = document.getElementById("send-button");
-        const status = document.getElementById("form-status");
+    <!-- EmailJS Library -->
+    <script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"></script>
 
-        form.addEventListener("submit", async function(event) {
-            event.preventDefault();
-
-            button.disabled = true;
-            button.textContent = "Sending...";
-            status.textContent = "";
-
-            try {
-                await emailjs.sendForm(
-                    "service_y35t0sd",
-                    "template_8cygrsk",
-                    form
-                );
-
-                status.textContent =
-                    "Your message has been sent successfully!";
-
-                status.style.color = "green";
-
-                form.reset();
-
-            } catch (error) {
-                console.error("EmailJS error:", error);
-
-                status.textContent =
-                    "Something went wrong. Please try again.";
-
-                status.style.color = "red";
-
-            } finally {
-                button.disabled = false;
-                button.textContent = "Send Message";
-            }
-        });
-    </script>
+    <!-- Contact JavaScript -->
+    <script src="contact.js"></script>
 
 </body>
 </html>
