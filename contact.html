@@ -4,9 +4,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
     <title>Contact | CodeCraft</title>
-
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
@@ -32,41 +30,25 @@
                 Contact me and tell me what you need.
             </p>
 
-            <form id="contact-form">
+            <form action="https://formsubmit.co/codecraft.eu@gmail.com" method="POST">
 
-                <input
-                    type="text"
-                    name="name"
-                    placeholder="Your Name"
-                    required
-                >
+                <input type="hidden" name="_subject" value="New CodeCraft inquiry">
+                <input type="hidden" name="_captcha" value="false">
 
-                <input
-                    type="email"
-                    name="email"
-                    placeholder="Your Email"
-                    required
-                >
+                <input type="text" name="name"
+                    placeholder="Your Name" required>
 
-                <input
-                    type="text"
-                    name="subject"
-                    placeholder="Project Type"
-                    required
-                >
+                <input type="email" name="email"
+                    placeholder="Your Email" required>
 
-                <textarea
-                    name="message"
+                <input type="text" name="subject"
+                    placeholder="Project Type" required>
+
+                <textarea name="message"
                     placeholder="Tell me about your project..."
-                    rows="6"
-                    required
-                ></textarea>
+                    rows="6" required></textarea>
 
-                <button type="submit" id="send-button">
-                    Send Message
-                </button>
-
-                <p id="form-status" role="status" aria-live="polite"></p>
+                <button type="submit">Send Message</button>
 
             </form>
 
@@ -76,12 +58,6 @@
     <footer>
         <p>© 2026 CodeCraft. All rights reserved.</p>
     </footer>
-
-    <!-- EmailJS Library -->
-    <script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"></script>
-
-    <!-- Contact JavaScript -->
-    <script src="contact.js"></script>
 
 </body>
 </html>

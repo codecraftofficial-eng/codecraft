@@ -22,11 +22,13 @@ form.addEventListener("submit", async function (event) {
     try {
 
         // Send email using EmailJS
-        await emailjs.sendForm(
+        const response = await emailjs.sendForm(
             "service_y35t0sd",
             "template_8cygrsk",
-            form
-        );
+    form
+);
+
+console.log("EMAILJS SUCCESS:", response.status, response.text);
 
         // Success message
         status.textContent =
